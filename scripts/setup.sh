@@ -5,7 +5,7 @@ set -e
 
 sudo apt update -y
 
-sudo apt upgrde -y
+sudo apt upgrade -y
 
 sudo apt install apache2 -y
 
